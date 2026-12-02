@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "toolpiper",
   "display_name": "ToolPiper",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "On-device MCP tools for macOS: local AI, speech, vision, browser automation, and system control, all running on your own Mac.",
   "long_description": "ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference on Metal and the Neural Engine, speech to text and text to speech, Apple Vision OCR and image analysis, Chrome automation over the accessibility tree, and native system control. This extension is a small forwarder: Claude Desktop launches it over stdio and it relays your requests to the ToolPiper already running on this Mac, over loopback. Nothing it sends leaves the machine.",
   "author": {
@@ -74,6 +74,14 @@
       "description": "Describe Asset"
     },
     {
+      "name": "asset_get",
+      "description": "Get Asset"
+    },
+    {
+      "name": "asset_list",
+      "description": "List Assets"
+    },
+    {
       "name": "audio_record",
       "description": "Record Audio"
     },
@@ -108,26 +116,6 @@
     {
       "name": "automation_update",
       "description": "Update Automation"
-    },
-    {
-      "name": "autopilot_history_query",
-      "description": "Query Autopilot History"
-    },
-    {
-      "name": "autopilot_resume",
-      "description": "Resume Autopilot"
-    },
-    {
-      "name": "autopilot_start",
-      "description": "Start Autopilot"
-    },
-    {
-      "name": "autopilot_status",
-      "description": "Autopilot Status"
-    },
-    {
-      "name": "autopilot_stop",
-      "description": "Stop Autopilot"
     },
     {
       "name": "browser_action",
@@ -382,8 +370,16 @@
       "description": "Export Flow"
     },
     {
+      "name": "flow_export_file",
+      "description": "Export Flow File"
+    },
+    {
       "name": "flow_get",
       "description": "Get Flow"
+    },
+    {
+      "name": "flow_import",
+      "description": "Import Flow"
     },
     {
       "name": "flow_list",
@@ -1590,6 +1586,10 @@
       "description": "Export Timeline"
     },
     {
+      "name": "video_export_animated",
+      "description": "Export Animated Image"
+    },
+    {
       "name": "video_export_file",
       "description": "Export Video To File"
     },
@@ -1732,6 +1732,10 @@
     {
       "name": "vision_screenshot",
       "description": "Take Screenshot"
+    },
+    {
+      "name": "vision_stream_read",
+      "description": "Read Stream Results"
     },
     {
       "name": "vision_stream_start",
