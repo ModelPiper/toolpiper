@@ -33,7 +33,7 @@ plugin's.
 
 ToolPiper.app must be installed and running. Download it from
 [modelpiper.com/download](https://modelpiper.com/download) or install it with Homebrew; it
-requires macOS 26 or later on Apple Silicon, and the free tier needs no account. If your agent
+requires macOS 27 or later on Apple Silicon, and the free tier needs no account. If your agent
 cannot reach the server, the bundled `toolpiper-setup` skill walks through the three checks
 (installed, running, listening) and the fix for each. It never edits your agent's
 configuration.

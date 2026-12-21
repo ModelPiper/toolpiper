@@ -1,6 +1,6 @@
 # ToolPiper for Claude Desktop
 
-**macOS 26 or later on Apple Silicon.** This extension talks to the ToolPiper app running on the
+**macOS 27 or later on Apple Silicon.** This extension talks to the ToolPiper app running on the
 same Mac. It does not work on Windows, on Linux, or on an Intel Mac, and it does nothing on its
 own: install ToolPiper first, from [modelpiper.com/toolpiper](https://modelpiper.com/toolpiper).
 

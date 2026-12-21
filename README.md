@@ -1,6 +1,6 @@
 # ToolPiper MCP Server for macOS
 
-**450+ Model Context Protocol tools, all running on-device.** ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference (llama.cpp on Metal, Apple Intelligence, speech on the Neural Engine), an OpenAI-compatible API at `localhost:9998`, and a built-in MCP server that exposes the whole machine to any MCP client: Claude Code, Cursor, Codex, or your own scripts.
+**500+ Model Context Protocol tools, all running on-device.** ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference (llama.cpp on Metal, Apple Intelligence, speech on the Neural Engine), an OpenAI-compatible API at `localhost:9998`, and a built-in MCP server that exposes the whole machine to any MCP client: Claude Code, Cursor, Codex, or your own scripts.
 
 No cloud required for local models. No Docker. No Python. No API keys. Your prompts, files and outputs stay on your Mac, and you can check what ToolPiper connects to yourself: `lsof -i -P | grep ToolPiper` while it runs.
 
@@ -58,19 +58,19 @@ Or as a manual server: `codex mcp add toolpiper --url http://127.0.0.1:9998/mcp`
 }
 ```
 
-**Claude Desktop, as a one-click extension:** download [`toolpiper-1.0.3.mcpb`](https://github.com/ModelPiper/toolpiper/releases/download/desktop-extension-v1.0.3/toolpiper-1.0.3.mcpb) from [Releases](https://github.com/ModelPiper/toolpiper/releases) and double-click it; Claude Desktop shows its install sheet. The JSON block above does not apply to Claude Desktop, whose config file runs local stdio servers only. Source, build script and privacy statement: [`desktop-extension/`](desktop-extension/). It is a small Node.js forwarder that relays Claude Desktop's stdio to the same loopback server, and it serves the `directory` profile: the catalog minus every tool that uses an AI model to generate images, video or audio.
+**Claude Desktop, as a one-click extension:** download [`toolpiper-1.0.4.mcpb`](https://github.com/ModelPiper/toolpiper/releases/download/desktop-extension-v1.0.4/toolpiper-1.0.4.mcpb) from [Releases](https://github.com/ModelPiper/toolpiper/releases) and double-click it; Claude Desktop shows its install sheet. The JSON block above does not apply to Claude Desktop, whose config file runs local stdio servers only. Source, build script and privacy statement: [`desktop-extension/`](desktop-extension/). It is a small Node.js forwarder that relays Claude Desktop's stdio to the same loopback server, and it serves the `directory` profile: the catalog minus every tool that uses an AI model to generate images, video or audio.
 
 Installing with an AI agent? Point it at [`llms-install.md`](llms-install.md).
 
 ## What's in the catalog
 
-450+ tools, 5 resources, and 5 workflow prompts. Names follow `<category>_<action>` (`vision_ocr`, `system_window_snap`, `browser_assert`). The live catalog, with per-tool documentation, is at [modelpiper.com/mcp-tools](https://modelpiper.com/mcp-tools).
+500+ tools, 5 resources, and 5 workflow prompts. Names follow `<category>_<action>` (`vision_ocr`, `system_window_snap`, `browser_assert`). The live catalog, with per-tool documentation, is at [modelpiper.com/mcp-tools](https://modelpiper.com/mcp-tools).
 
 | Category | Examples | What it covers |
 |---|---|---|
 | Core AI | `chat`, `audio_transcribe`, `audio_speak`, `text_embed` | Local LLM inference, speech-to-text and text-to-speech on the Neural Engine, embeddings |
 | Apple frameworks + RAG | `vision_ocr`, `image_analyze`, `text_analyze`, `rag_query` | Apple Vision OCR, image analysis, natural-language analysis, hybrid HNSW + BM25 document search |
-| Browser automation | `browser_snapshot`, `browser_action`, `browser_assert`, `browser_intercept` | Chrome via CDP: AX-tree snapshots, self-healing selectors, network mocking, Web Vitals, coverage |
+| Browser automation | `browser_snapshot`, `browser_action`, `browser_assert`, `browser_intercept_rule_add` | Chrome via CDP: AX-tree snapshots, self-healing selectors, network mocking, Web Vitals, coverage |
 | Testing | `test_run`, `test_save`, `test_export` | Saved browser flows, fast replay, Playwright/Cypress export |
 | System actions | `system_*` | Windows, Spaces, clipboard (with OCR'd history), audio, displays, Finder, Calendar, Reminders, Contacts, notifications, processes, network, Bluetooth, Shortcuts, and more |
 | Video creator | `video_record`, `video_render`, `video_edit_timeline` | Screen-recorded screenplays, non-destructive timeline editing, OTIO/FCP XML/EDL export |
@@ -113,7 +113,7 @@ You will see update, license and activity requests to modelpiper.com hosts, opti
 
 ## Requirements and pricing
 
-- macOS 26 or later on Apple Silicon
+- macOS 27 or later on Apple Silicon
 - **Free:** the full local model runner and every speech feature (transcription, text to speech, dictation). No caps, no account.
 - Paid plans add more of the catalog. The current ladder is at [modelpiper.com/pricing](https://modelpiper.com/pricing).
 

@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "toolpiper",
   "display_name": "ToolPiper",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "On-device MCP tools for macOS: local AI, speech, vision, browser automation, and system control, all running on your own Mac.",
   "long_description": "ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference on Metal and the Neural Engine, speech to text and text to speech, Apple Vision OCR and image analysis, Chrome automation over the accessibility tree, and native system control. This extension is a small forwarder: Claude Desktop launches it over stdio and it relays your requests to the ToolPiper already running on this Mac, over loopback. Nothing it sends leaves the machine.",
   "author": {
@@ -82,6 +82,14 @@
       "description": "List Assets"
     },
     {
+      "name": "audio_embed",
+      "description": "Embed a Recording"
+    },
+    {
+      "name": "audio_mixer_state",
+      "description": "Audio Mixer State"
+    },
+    {
       "name": "audio_record",
       "description": "Record Audio"
     },
@@ -126,20 +134,44 @@
       "description": "Browser Assert"
     },
     {
+      "name": "browser_audit",
+      "description": "Audit Browser Page"
+    },
+    {
       "name": "browser_autofill",
       "description": "Browser Autofill"
     },
     {
+      "name": "browser_channel_list",
+      "description": "List Browser Channels"
+    },
+    {
       "name": "browser_connect",
-      "description": "Browser Connection"
+      "description": "Connect Browser"
+    },
+    {
+      "name": "browser_connection_close",
+      "description": "Leave Browser Workspace"
+    },
+    {
+      "name": "browser_connection_status",
+      "description": "Browser Connection Status"
     },
     {
       "name": "browser_console",
       "description": "Browser Console"
     },
     {
-      "name": "browser_coverage",
-      "description": "Code Coverage"
+      "name": "browser_coverage_start",
+      "description": "Start Code Coverage"
+    },
+    {
+      "name": "browser_coverage_status",
+      "description": "Code Coverage Status"
+    },
+    {
+      "name": "browser_coverage_stop",
+      "description": "Stop Code Coverage"
     },
     {
       "name": "browser_detect",
@@ -158,20 +190,72 @@
       "description": "Browser Emulate"
     },
     {
+      "name": "browser_emulate_reset",
+      "description": "Reset Browser Emulation"
+    },
+    {
+      "name": "browser_emulate_status",
+      "description": "Browser Emulation Status"
+    },
+    {
       "name": "browser_eval",
       "description": "Evaluate JavaScript"
     },
     {
-      "name": "browser_intercept",
-      "description": "Intercept Requests"
+      "name": "browser_intercept_disable",
+      "description": "Disable Request Interception"
+    },
+    {
+      "name": "browser_intercept_enable",
+      "description": "Enable Request Interception"
+    },
+    {
+      "name": "browser_intercept_rule_add",
+      "description": "Add Mock Rule"
+    },
+    {
+      "name": "browser_intercept_rule_clear",
+      "description": "Clear Mock Rules"
+    },
+    {
+      "name": "browser_intercept_rule_list",
+      "description": "List Mock Rules"
+    },
+    {
+      "name": "browser_intercept_rule_remove",
+      "description": "Remove Mock Rule"
+    },
+    {
+      "name": "browser_intercept_status",
+      "description": "Request Interception Status"
     },
     {
       "name": "browser_locator",
       "description": "Browser Locator"
     },
     {
-      "name": "browser_network",
-      "description": "Browser Network"
+      "name": "browser_network_body_get",
+      "description": "Get Network Response Body"
+    },
+    {
+      "name": "browser_network_clear",
+      "description": "Clear Network Log"
+    },
+    {
+      "name": "browser_network_disable",
+      "description": "Disable Network Logging"
+    },
+    {
+      "name": "browser_network_enable",
+      "description": "Enable Network Logging"
+    },
+    {
+      "name": "browser_network_list",
+      "description": "List Network Requests"
+    },
+    {
+      "name": "browser_network_status",
+      "description": "Read Network Logging Status"
     },
     {
       "name": "browser_page_close",
@@ -194,14 +278,6 @@
       "description": "Browser PDF"
     },
     {
-      "name": "browser_performance",
-      "description": "Browser Performance"
-    },
-    {
-      "name": "browser_record",
-      "description": "Record Interactions"
-    },
-    {
       "name": "browser_snapshot",
       "description": "Browser Snapshot"
     },
@@ -214,40 +290,88 @@
       "description": "List Page Sources"
     },
     {
-      "name": "browser_storage",
-      "description": "Browser Storage"
+      "name": "browser_storage_clear",
+      "description": "Clear Browser Storage"
+    },
+    {
+      "name": "browser_storage_export",
+      "description": "Export Browser Storage"
+    },
+    {
+      "name": "browser_storage_get",
+      "description": "Read Browser Storage"
+    },
+    {
+      "name": "browser_storage_import",
+      "description": "Import Browser Storage"
+    },
+    {
+      "name": "browser_storage_set",
+      "description": "Set Browser Storage"
     },
     {
       "name": "browser_style_get",
       "description": "Read Element Styles"
     },
     {
+      "name": "browser_trace_analyze",
+      "description": "Analyze Browser Trace"
+    },
+    {
+      "name": "browser_trace_start",
+      "description": "Start Browser Trace"
+    },
+    {
+      "name": "browser_trace_status",
+      "description": "Read Browser Trace Status"
+    },
+    {
+      "name": "browser_trace_stop",
+      "description": "Stop Browser Trace"
+    },
+    {
       "name": "browser_viewport_resize",
       "description": "Resize Browser Viewport"
     },
     {
-      "name": "browser_webauthn",
-      "description": "WebAuthn Testing"
+      "name": "browser_webauthn_credential_list",
+      "description": "List Virtual Authenticator Credentials"
     },
     {
-      "name": "browser_webmcp",
-      "description": "Browser WebMCP"
+      "name": "browser_webauthn_credential_remove",
+      "description": "Remove Virtual Authenticator Credential"
+    },
+    {
+      "name": "browser_webauthn_disable",
+      "description": "Disable Virtual Authenticator"
+    },
+    {
+      "name": "browser_webauthn_enable",
+      "description": "Enable Virtual Authenticator"
+    },
+    {
+      "name": "browser_webauthn_status",
+      "description": "Read Virtual Authenticator Status"
+    },
+    {
+      "name": "browser_webauthn_verified_set",
+      "description": "Set Virtual User Verification"
+    },
+    {
+      "name": "browser_webmcp_list",
+      "description": "List Page WebMCP Tools"
+    },
+    {
+      "name": "browser_webmcp_run",
+      "description": "Run Page WebMCP Tool"
     },
     {
       "name": "chat",
-      "description": "Chat with Local LLM"
+      "description": "Chat with LLM"
     },
     {
-      "name": "claude_code_engine_set",
-      "description": "Run Claude Code on ToolPiper"
-    },
-    {
-      "name": "claude_code_status",
-      "description": "Claude Code Status"
-    },
-    {
-      "name": "code_search",
-      "description": "Search Code"
+      "name": "code_test_run",
+      "description": "Run Project Tests"
     },
     {
       "name": "conversation_create",
@@ -292,6 +416,42 @@
     {
       "name": "conversation_workbench_open",
       "description": "Open Workbench Tab"
+    },
+    {
+      "name": "credential_code_sign",
+      "description": "Sign Code with a Saved Certificate"
+    },
+    {
+      "name": "credential_create",
+      "description": "Create a Saved Credential"
+    },
+    {
+      "name": "credential_delete",
+      "description": "Delete a Saved Credential"
+    },
+    {
+      "name": "credential_get",
+      "description": "Read a Saved Credential"
+    },
+    {
+      "name": "credential_list",
+      "description": "List Saved Credentials"
+    },
+    {
+      "name": "credential_page_fill",
+      "description": "Sign In with a Saved Login"
+    },
+    {
+      "name": "credential_program_run",
+      "description": "Run a Program with a Saved Credential"
+    },
+    {
+      "name": "credential_request_send",
+      "description": "Send a Request with a Saved Key"
+    },
+    {
+      "name": "credential_update",
+      "description": "Change a Saved Credential"
     },
     {
       "name": "doc_export",
@@ -351,11 +511,15 @@
     },
     {
       "name": "file_pick_directory",
-      "description": "Pick Directory"
+      "description": "Pick File or Folder"
     },
     {
       "name": "file_read",
       "description": "Read File"
+    },
+    {
+      "name": "file_search_content",
+      "description": "Search File Contents"
     },
     {
       "name": "file_write",
@@ -384,6 +548,14 @@
     {
       "name": "flow_list",
       "description": "List Flows"
+    },
+    {
+      "name": "flow_record",
+      "description": "Record Flow Steps"
+    },
+    {
+      "name": "flow_record_stop",
+      "description": "Stop Recording Flow Steps"
     },
     {
       "name": "flow_run",
@@ -446,6 +618,10 @@
       "description": "GSC Sitemaps"
     },
     {
+      "name": "gsc_sitemap_submit",
+      "description": "Submit GSC Sitemap"
+    },
+    {
       "name": "http_request",
       "description": "HTTP Request"
     },
@@ -488,6 +664,10 @@
     {
       "name": "image_edit",
       "description": "Edit Image"
+    },
+    {
+      "name": "image_embed",
+      "description": "Embed an Image"
     },
     {
       "name": "image_erase_region",
@@ -598,10 +778,6 @@
       "description": "Upscale Image"
     },
     {
-      "name": "image_upscale_benchmark",
-      "description": "Run Upscale Benchmark"
-    },
-    {
       "name": "job_cancel",
       "description": "Cancel Job"
     },
@@ -630,6 +806,10 @@
       "description": "Record Live Stream"
     },
     {
+      "name": "media_record_stop",
+      "description": "Stop Live Stream Recording"
+    },
+    {
       "name": "model_checkpoint_add",
       "description": "Add BYO Native Checkpoint"
     },
@@ -644,6 +824,10 @@
     {
       "name": "model_download_list",
       "description": "List Active Model Downloads"
+    },
+    {
+      "name": "model_helper_list",
+      "description": "List Helping Macs"
     },
     {
       "name": "model_list",
@@ -754,6 +938,14 @@
       "description": "Re-index RAG Collection"
     },
     {
+      "name": "rag_ingest_cancel",
+      "description": "Cancel RAG Indexing"
+    },
+    {
+      "name": "rag_ingest_status",
+      "description": "Check RAG Indexing Progress"
+    },
+    {
       "name": "rag_query",
       "description": "Search Knowledge Base"
     },
@@ -800,10 +992,6 @@
     {
       "name": "storyboard_assemble",
       "description": "Assemble Storyboard"
-    },
-    {
-      "name": "storyboard_create",
-      "description": "Create Storyboard"
     },
     {
       "name": "storyboard_get",
@@ -900,10 +1088,6 @@
     {
       "name": "system_app_list",
       "description": "List Apps"
-    },
-    {
-      "name": "system_app_press",
-      "description": "Native App Press"
     },
     {
       "name": "system_app_resolve",
@@ -1074,8 +1258,12 @@
       "description": "Write Defaults"
     },
     {
-      "name": "system_desktop_hot_corners",
+      "name": "system_desktop_hot_corner_list",
       "description": "Hot Corners"
+    },
+    {
+      "name": "system_desktop_hot_corner_set",
+      "description": "Set Hot Corner"
     },
     {
       "name": "system_desktop_screensaver_start",
@@ -1178,8 +1366,16 @@
       "description": "Reveal in Finder"
     },
     {
-      "name": "system_finder_tags",
-      "description": "Get/Set Finder Tags"
+      "name": "system_finder_search",
+      "description": "Search This Mac"
+    },
+    {
+      "name": "system_finder_tags_get",
+      "description": "Get Finder Tags"
+    },
+    {
+      "name": "system_finder_tags_set",
+      "description": "Set Finder Tags"
     },
     {
       "name": "system_finder_trash",
@@ -1462,6 +1658,10 @@
       "description": "Open URL"
     },
     {
+      "name": "system_user_info",
+      "description": "User Info"
+    },
+    {
       "name": "system_volume_set",
       "description": "Set Volume"
     },
@@ -1502,10 +1702,6 @@
       "description": "Snap Window"
     },
     {
-      "name": "task_complete",
-      "description": "Complete Task"
-    },
-    {
       "name": "task_create",
       "description": "Create Task"
     },
@@ -1538,8 +1734,16 @@
       "description": "Add Timeline Clip"
     },
     {
+      "name": "video_add_keyframe",
+      "description": "Add Zoom Keyframe"
+    },
+    {
       "name": "video_add_speech",
       "description": "Add Speech"
+    },
+    {
+      "name": "video_cancel",
+      "description": "Cancel Screenplay Stage"
     },
     {
       "name": "video_capabilities",
@@ -1582,6 +1786,14 @@
       "description": "Edit Timeline Segments"
     },
     {
+      "name": "video_embed",
+      "description": "Embed a Video"
+    },
+    {
+      "name": "video_erase_region",
+      "description": "Erase a Tracked Object from a Video"
+    },
+    {
       "name": "video_export",
       "description": "Export Timeline"
     },
@@ -1595,7 +1807,7 @@
     },
     {
       "name": "video_export_timeline",
-      "description": "Export Timeline"
+      "description": "Export Screenplay Timeline"
     },
     {
       "name": "video_frames",
@@ -1611,7 +1823,11 @@
     },
     {
       "name": "video_import_media",
-      "description": "Import External Video"
+      "description": "Import Video into Screenplay"
+    },
+    {
+      "name": "video_inpaint_region",
+      "description": "Replace a Tracked Object in a Video"
     },
     {
       "name": "video_inspect",
@@ -1627,11 +1843,11 @@
     },
     {
       "name": "video_preview",
-      "description": "Preview Video"
+      "description": "Preview Screenplay"
     },
     {
       "name": "video_record",
-      "description": "Record Video"
+      "description": "Record Screenplay"
     },
     {
       "name": "video_rehearse",
@@ -1640,6 +1856,10 @@
     {
       "name": "video_remove_clip",
       "description": "Remove Timeline Clip"
+    },
+    {
+      "name": "video_remove_keyframe",
+      "description": "Remove Zoom Keyframe"
     },
     {
       "name": "video_render",
@@ -1670,10 +1890,6 @@
       "description": "Set Clip / Track Property"
     },
     {
-      "name": "video_set_keyframes",
-      "description": "Set Zoom Keyframe"
-    },
-    {
       "name": "video_set_render_range",
       "description": "Set Render Range"
     },
@@ -1682,8 +1898,12 @@
       "description": "Set Speech"
     },
     {
-      "name": "video_settings",
+      "name": "video_settings_get",
       "description": "Video Settings"
+    },
+    {
+      "name": "video_settings_set",
+      "description": "Update Video Settings"
     },
     {
       "name": "video_split",
@@ -1722,6 +1942,10 @@
       "description": "Record Screen"
     },
     {
+      "name": "vision_record_stop",
+      "description": "Stop Screen Recording"
+    },
+    {
       "name": "vision_region_get",
       "description": "Get Capture Region"
     },
@@ -1744,10 +1968,6 @@
     {
       "name": "vision_stream_stop",
       "description": "Stop Stream"
-    },
-    {
-      "name": "voice_chat_history_clear",
-      "description": "Clear Voice Chat History"
     },
     {
       "name": "voice_chat_memory_add",

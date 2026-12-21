@@ -21,7 +21,7 @@ still starting.
 - **Not installed.** Tell the user to download the DMG from https://modelpiper.com/download,
   drag ToolPiper.app to `/Applications`, and launch it once, or to install it with Homebrew:
   `brew tap modelpiper/tap`, `brew trust modelpiper/tap`, `brew install --cask toolpiper`. It
-  requires macOS 26 or later on Apple Silicon. The free tier needs no account.
+  requires macOS 27 or later on Apple Silicon. The free tier needs no account.
 - **Installed but not running.** Run `open -a ToolPiper` and wait until `/health` answers (a
   few seconds). Then reconnect: in Claude Code run `/mcp` or start a new session; in Codex start
   a new session.

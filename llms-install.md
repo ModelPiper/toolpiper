@@ -4,7 +4,7 @@ This guide is for AI agents (Claude Code, Cline, Cursor, Codex, etc.) installing
 
 ## Requirements
 
-- macOS 26 or later on Apple Silicon
+- macOS 27 or later on Apple Silicon
 - No Docker, no Python, no API keys, no account
 
 ## Step 1: Install the app
@@ -60,7 +60,7 @@ claude mcp add -s user --transport http toolpiper "http://127.0.0.1:9998/mcp?pro
 
 1. Confirm the app is running: `pgrep -x ToolPiper` prints a process id.
 2. Confirm the server is listening: `curl -s http://127.0.0.1:9998/health` returns JSON containing `"status":"ok"`.
-3. From the MCP client, list tools. The catalog reports 450+ tools, 5 resources, and 5 prompts. A quick smoke test: call `system_status` with no arguments.
+3. From the MCP client, list tools. The catalog reports 500+ tools, 5 resources, and 5 prompts. A quick smoke test: call `system_status` with no arguments.
 
 ## Troubleshooting
 
