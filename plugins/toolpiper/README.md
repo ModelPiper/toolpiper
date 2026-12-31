@@ -1,6 +1,6 @@
 # ToolPiper plugin for Claude Code and Codex
 
-This plugin connects Claude Code or Codex to [ToolPiper](https://modelpiper.com/toolpiper), the
+This plugin connects Claude Code or Codex to [ToolPiper](https://toolpiper.com/toolpiper), the
 on-device AI platform for macOS. It declares one MCP server, `toolpiper`, at
 `http://127.0.0.1:9998/mcp`, and carries no tools of its own: every tool schema is read from the
 running app at connect time, so the plugin costs nothing in context until a tool is actually
@@ -32,7 +32,7 @@ plugin's.
 ## Requirement
 
 ToolPiper.app must be installed and running. Download it from
-[modelpiper.com/download](https://modelpiper.com/download) or install it with Homebrew; it
+[toolpiper.com/download](https://toolpiper.com/download) or install it with Homebrew; it
 requires macOS 27 or later on Apple Silicon, and the free tier needs no account. If your agent
 cannot reach the server, the bundled `toolpiper-setup` skill walks through the three checks
 (installed, running, listening) and the fix for each. It never edits your agent's

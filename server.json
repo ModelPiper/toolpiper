@@ -10,7 +10,7 @@
   },
   "icons": [
     {
-      "src": "https://modelpiper.com/press/toolpiper-icon.png",
+      "src": "https://toolpiper.com/press/toolpiper-icon.png",
       "mimeType": "image/png",
       "sizes": [
         "128x128"
@@ -19,7 +19,7 @@
   ],
   "packages": [],
   "remotes": [],
-  "websiteUrl": "https://modelpiper.com/toolpiper",
+  "websiteUrl": "https://toolpiper.com/toolpiper",
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "resources": 5,
@@ -44,7 +44,7 @@
       "transports": [
         "streamable-http"
       ],
-      "setup": "Install ToolPiper from https://modelpiper.com/download, launch it once, then: claude mcp add -s user --transport http toolpiper http://127.0.0.1:9998/mcp"
+      "setup": "Install ToolPiper from https://toolpiper.com/download, launch it once, then: claude mcp add -s user --transport http toolpiper http://127.0.0.1:9998/mcp"
     }
   }
 }

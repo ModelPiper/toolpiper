@@ -1,13 +1,13 @@
 # ToolPiper MCP Server for macOS
 
-**500+ Model Context Protocol tools, all running on-device.** ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference (llama.cpp on Metal, Apple Intelligence, speech on the Neural Engine), an OpenAI-compatible API at `localhost:9998`, and a built-in MCP server that exposes the whole machine to any MCP client: Claude Code, Cursor, Codex, or your own scripts.
+**500+ Model Context Protocol tools, all running on-device.** ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference (llama.cpp and MLX on Metal, speech on the Neural Engine), an OpenAI-compatible API at `localhost:9998`, and a built-in MCP server that exposes the whole machine to any MCP client: Claude Code, Cursor, Codex, or your own scripts.
 
 No cloud required for local models. No Docker. No Python. No API keys. Your prompts, files and outputs stay on your Mac, and you can check what ToolPiper connects to yourself: `lsof -i -P | grep ToolPiper` while it runs.
 
-- **Website:** https://modelpiper.com/toolpiper
-- **Download:** https://modelpiper.com/download (free; the full local model runner has no caps and needs no account)
-- **Docs:** https://modelpiper.com/docs/toolpiper
-- **Tool catalog:** https://modelpiper.com/mcp-tools
+- **Website:** https://toolpiper.com/toolpiper
+- **Download:** https://toolpiper.com/download (free; the full local model runner has no caps and needs no account)
+- **Docs:** https://toolpiper.com/docs/toolpiper
+- **Tool catalog:** https://toolpiper.com/mcp-tools
 - **Community:** https://github.com/ModelPiper/modelpiper-community
 
 > This repository is the official home for ToolPiper's MCP server manifest (`server.json`), the Claude Code plugin (`plugins/toolpiper`), and the setup guides. The ToolPiper app itself is not open source, but its privacy claims do not ask for trust: every byte of network traffic is observable on your own machine. Open-source siblings live in this org: [PiperSR](https://github.com/ModelPiper/PiperSR) (ANE super-resolution model), [FluidAudio](https://github.com/ModelPiper/FluidAudio), [mlx-audio-swift](https://github.com/ModelPiper/mlx-audio-swift).
@@ -16,7 +16,7 @@ No cloud required for local models. No Docker. No Python. No API keys. Your prom
 
 Install ToolPiper, launch it once, then connect any MCP client over Streamable HTTP. Loopback connections need no auth: no token, no OAuth step.
 
-Download the disk image from [modelpiper.com/download](https://modelpiper.com/download), or install with Homebrew:
+Download the disk image from [toolpiper.com/download](https://toolpiper.com/download), or install with Homebrew:
 
 ```bash
 brew tap modelpiper/tap
@@ -58,13 +58,13 @@ Or as a manual server: `codex mcp add toolpiper --url http://127.0.0.1:9998/mcp`
 }
 ```
 
-**Claude Desktop, as a one-click extension:** download [`toolpiper-1.0.4.mcpb`](https://github.com/ModelPiper/toolpiper/releases/download/desktop-extension-v1.0.4/toolpiper-1.0.4.mcpb) from [Releases](https://github.com/ModelPiper/toolpiper/releases) and double-click it; Claude Desktop shows its install sheet. The JSON block above does not apply to Claude Desktop, whose config file runs local stdio servers only. Source, build script and privacy statement: [`desktop-extension/`](desktop-extension/). It is a small Node.js forwarder that relays Claude Desktop's stdio to the same loopback server, and it serves the `directory` profile: the catalog minus every tool that uses an AI model to generate images, video or audio.
+**Claude Desktop, as a one-click extension:** download [`toolpiper-1.0.5.mcpb`](https://github.com/ModelPiper/toolpiper/releases/download/desktop-extension-v1.0.5/toolpiper-1.0.5.mcpb) from [Releases](https://github.com/ModelPiper/toolpiper/releases) and double-click it; Claude Desktop shows its install sheet. The JSON block above does not apply to Claude Desktop, whose config file runs local stdio servers only. Source, build script and privacy statement: [`desktop-extension/`](desktop-extension/). It is a small Node.js forwarder that relays Claude Desktop's stdio to the same loopback server, and it serves the `directory` profile: the catalog minus every tool that uses an AI model to generate images, video or audio.
 
 Installing with an AI agent? Point it at [`llms-install.md`](llms-install.md).
 
 ## What's in the catalog
 
-500+ tools, 5 resources, and 5 workflow prompts. Names follow `<category>_<action>` (`vision_ocr`, `system_window_snap`, `browser_assert`). The live catalog, with per-tool documentation, is at [modelpiper.com/mcp-tools](https://modelpiper.com/mcp-tools).
+500+ tools, 5 resources, and 5 workflow prompts. Names follow `<category>_<action>` (`vision_ocr`, `system_window_snap`, `browser_assert`). The live catalog, with per-tool documentation, is at [toolpiper.com/mcp-tools](https://toolpiper.com/mcp-tools).
 
 | Category | Examples | What it covers |
 |---|---|---|
@@ -109,17 +109,17 @@ Your prompts, files and outputs stay on your Mac when you use local models. Tool
 lsof -i -P | grep ToolPiper
 ```
 
-You will see update, license and activity requests to modelpiper.com hosts, optional usage counts to PostHog if you leave them on, plus any downloads or providers you chose, and none of them carry your content. Full policy: [modelpiper.com/privacy](https://modelpiper.com/privacy).
+You will see update, license and activity requests to toolpiper.com hosts, optional usage counts to PostHog if you leave them on, plus any downloads or providers you chose, and none of them carry your content. Full policy: [toolpiper.com/privacy](https://toolpiper.com/privacy).
 
 ## Requirements and pricing
 
 - macOS 27 or later on Apple Silicon
 - **Free:** the full local model runner and every speech feature (transcription, text to speech, dictation). No caps, no account.
-- Paid plans add more of the catalog. The current ladder is at [modelpiper.com/pricing](https://modelpiper.com/pricing).
+- Paid plans add more of the catalog. The current ladder is at [toolpiper.com/pricing](https://toolpiper.com/pricing).
 
 ## FAQ
 
-**Is this the same as "ToolPipe"?** No. ToolPiper (this page, `modelpiper.com`) is the macOS MCP server by ModelPiper. Unrelated projects with similar names exist in some directories.
+**Is this the same as "ToolPipe"?** No. ToolPiper (this page, `toolpiper.com`) is the macOS MCP server by PiperKit Inc. Unrelated projects with similar names exist in some directories.
 
 **What does the MIT license in this repo cover?** The contents of this repository: the server manifest, the Claude Code plugin, and the setup guides. The ToolPiper app itself is proprietary.
 

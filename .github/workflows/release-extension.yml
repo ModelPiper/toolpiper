@@ -68,7 +68,7 @@ jobs:
           {
             echo "Claude Desktop extension for ToolPiper. Double-click \`toolpiper-$VERSION.mcpb\` to install it in Claude Desktop. It connects Claude Desktop to the ToolPiper running on your Mac, over loopback only."
             echo
-            echo "Requires ToolPiper 0.0.10-beta or later, from https://modelpiper.com/download (macOS 26 or later on Apple Silicon)."
+            echo "Requires ToolPiper 0.0.10-beta or later, from https://toolpiper.com/download (macOS 27 or later on Apple Silicon, with Beta 10 there for macOS 26)."
             echo
             echo "SHA-256: \`$SHA256\`"
           } > "$RUNNER_TEMP/notes.md"

@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "toolpiper",
   "display_name": "ToolPiper",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "On-device MCP tools for macOS: local AI, speech, vision, browser automation, and system control, all running on your own Mac.",
   "long_description": "ToolPiper is a native macOS app that turns your Mac into a local AI platform: bundled inference on Metal and the Neural Engine, speech to text and text to speech, Apple Vision OCR and image analysis, Chrome automation over the accessibility tree, and native system control. This extension is a small forwarder: Claude Desktop launches it over stdio and it relays your requests to the ToolPiper already running on this Mac, over loopback. Nothing it sends leaves the machine.",
   "author": {
@@ -54,6 +54,14 @@
   "tools_generated": true,
   "tools": [
     {
+      "name": "agent_run",
+      "description": "Run Agent"
+    },
+    {
+      "name": "api_request",
+      "description": "Call an API with a Saved Key"
+    },
+    {
       "name": "archive_create",
       "description": "Create Archive"
     },
@@ -82,16 +90,24 @@
       "description": "List Assets"
     },
     {
+      "name": "asset_update",
+      "description": "Update Asset"
+    },
+    {
+      "name": "audio_clip",
+      "description": "Trim Audio"
+    },
+    {
       "name": "audio_embed",
       "description": "Embed a Recording"
     },
     {
-      "name": "audio_mixer_state",
-      "description": "Audio Mixer State"
-    },
-    {
       "name": "audio_record",
       "description": "Record Audio"
+    },
+    {
+      "name": "audio_record_stop",
+      "description": "Stop Audio Recording"
     },
     {
       "name": "audio_transcribe",
@@ -278,6 +294,10 @@
       "description": "Browser PDF"
     },
     {
+      "name": "browser_sign_in",
+      "description": "Sign In with a Saved Login"
+    },
+    {
       "name": "browser_snapshot",
       "description": "Browser Snapshot"
     },
@@ -370,6 +390,10 @@
       "description": "Chat with LLM"
     },
     {
+      "name": "code_sign",
+      "description": "Sign Code with a Saved Certificate"
+    },
+    {
       "name": "code_test_run",
       "description": "Run Project Tests"
     },
@@ -418,10 +442,6 @@
       "description": "Open Workbench Tab"
     },
     {
-      "name": "credential_code_sign",
-      "description": "Sign Code with a Saved Certificate"
-    },
-    {
       "name": "credential_create",
       "description": "Create a Saved Credential"
     },
@@ -436,18 +456,6 @@
     {
       "name": "credential_list",
       "description": "List Saved Credentials"
-    },
-    {
-      "name": "credential_page_fill",
-      "description": "Sign In with a Saved Login"
-    },
-    {
-      "name": "credential_program_run",
-      "description": "Run a Program with a Saved Credential"
-    },
-    {
-      "name": "credential_request_send",
-      "description": "Send a Request with a Saved Key"
     },
     {
       "name": "credential_update",
@@ -491,11 +499,7 @@
     },
     {
       "name": "file_delete",
-      "description": "Delete File"
-    },
-    {
-      "name": "file_delete_directory",
-      "description": "Delete Directory"
+      "description": "Delete File or Folder"
     },
     {
       "name": "file_edit",
@@ -586,6 +590,10 @@
       "description": "Git Push"
     },
     {
+      "name": "git_stage",
+      "description": "Git Stage"
+    },
+    {
       "name": "git_status",
       "description": "Git Status"
     },
@@ -668,6 +676,10 @@
     {
       "name": "image_embed",
       "description": "Embed an Image"
+    },
+    {
+      "name": "image_enrich",
+      "description": "Enrich Image With Camera Data"
     },
     {
       "name": "image_erase_region",
@@ -782,6 +794,10 @@
       "description": "Cancel Job"
     },
     {
+      "name": "job_list",
+      "description": "List Jobs"
+    },
+    {
       "name": "job_result",
       "description": "Get Job Result"
     },
@@ -810,8 +826,32 @@
       "description": "Stop Live Stream Recording"
     },
     {
+      "name": "memory_add",
+      "description": "Add to Memory"
+    },
+    {
+      "name": "memory_delete",
+      "description": "Forget"
+    },
+    {
+      "name": "memory_list",
+      "description": "List Memory"
+    },
+    {
+      "name": "memory_search",
+      "description": "Search Memory"
+    },
+    {
+      "name": "memory_update",
+      "description": "Correct Memory"
+    },
+    {
       "name": "model_checkpoint_add",
-      "description": "Add BYO Native Checkpoint"
+      "description": "Add Your Own Media Model"
+    },
+    {
+      "name": "model_delete",
+      "description": "Delete Model"
     },
     {
       "name": "model_download",
@@ -866,6 +906,10 @@
       "description": "OAuth Connection Status"
     },
     {
+      "name": "object_create",
+      "description": "Make a 3D Object"
+    },
+    {
       "name": "pdf_extract",
       "description": "Extract from PDF"
     },
@@ -918,8 +962,8 @@
       "description": "Add to Queue"
     },
     {
-      "name": "queue_add_variant",
-      "description": "Add Hook Variant"
+      "name": "queue_delete",
+      "description": "Delete Queued Draft"
     },
     {
       "name": "queue_list",
@@ -928,6 +972,18 @@
     {
       "name": "queue_publish",
       "description": "Publish from Queue"
+    },
+    {
+      "name": "queue_update",
+      "description": "Edit Queued Draft"
+    },
+    {
+      "name": "rag_collection_create",
+      "description": "Create Knowledge Base"
+    },
+    {
+      "name": "rag_collection_delete",
+      "description": "Delete Knowledge Base"
     },
     {
       "name": "rag_collection_list",
@@ -986,32 +1042,24 @@
       "description": "Test Sieve on URL"
     },
     {
-      "name": "storyboard_add_shot",
-      "description": "Add Storyboard Shot"
+      "name": "skill_create",
+      "description": "Create Skill"
     },
     {
-      "name": "storyboard_assemble",
-      "description": "Assemble Storyboard"
+      "name": "skill_delete",
+      "description": "Delete Skill"
     },
     {
-      "name": "storyboard_get",
-      "description": "Get Storyboard"
+      "name": "skill_get",
+      "description": "Get Skill"
     },
     {
-      "name": "storyboard_remove_shot",
-      "description": "Remove Storyboard Shot"
+      "name": "skill_list",
+      "description": "List Skills"
     },
     {
-      "name": "storyboard_reorder",
-      "description": "Reorder Storyboard Shots"
-    },
-    {
-      "name": "storyboard_set_shot",
-      "description": "Set Storyboard Shot"
-    },
-    {
-      "name": "storyboard_update",
-      "description": "Update Storyboard Scene"
+      "name": "skill_update",
+      "description": "Update Skill"
     },
     {
       "name": "stream_save",
@@ -1130,8 +1178,20 @@
       "description": "Appearance State"
     },
     {
+      "name": "system_audio_app_list",
+      "description": "List Apps Making Sound"
+    },
+    {
+      "name": "system_audio_app_mute_set",
+      "description": "Mute One App"
+    },
+    {
       "name": "system_audio_device_list",
       "description": "List Audio Devices"
+    },
+    {
+      "name": "system_audio_input_set",
+      "description": "Switch Microphone"
     },
     {
       "name": "system_audio_output_set",
@@ -1298,6 +1358,10 @@
       "description": "List Displays"
     },
     {
+      "name": "system_display_main_set",
+      "description": "Set Main Display"
+    },
+    {
       "name": "system_display_mirror_set",
       "description": "Mirror Displays"
     },
@@ -1438,6 +1502,10 @@
       "description": "Lock Screen"
     },
     {
+      "name": "system_log_search",
+      "description": "Search ToolPiper's Log"
+    },
+    {
       "name": "system_logout",
       "description": "Log Out"
     },
@@ -1542,6 +1610,10 @@
       "description": "List Processes"
     },
     {
+      "name": "system_process_quit",
+      "description": "Quit App"
+    },
+    {
       "name": "system_reminder_complete",
       "description": "Complete Reminder"
     },
@@ -1560,6 +1632,10 @@
     {
       "name": "system_reminder_list_list",
       "description": "List Reminder Lists"
+    },
+    {
+      "name": "system_reminder_update",
+      "description": "Update Reminder"
     },
     {
       "name": "system_resources",
@@ -1730,16 +1806,40 @@
       "description": "Search Tools"
     },
     {
-      "name": "video_add_clip",
-      "description": "Add Timeline Clip"
+      "name": "transcript_get",
+      "description": "Read the Transcript"
+    },
+    {
+      "name": "transcript_speaker_set",
+      "description": "Name a Speaker"
+    },
+    {
+      "name": "transcript_start",
+      "description": "Start a Transcript"
+    },
+    {
+      "name": "transcript_stop",
+      "description": "Finish the Transcript"
     },
     {
       "name": "video_add_keyframe",
       "description": "Add Zoom Keyframe"
     },
     {
+      "name": "video_add_scene",
+      "description": "Add a Scene"
+    },
+    {
+      "name": "video_add_sound",
+      "description": "Add a Sound"
+    },
+    {
       "name": "video_add_speech",
       "description": "Add Speech"
+    },
+    {
+      "name": "video_animate",
+      "description": "Make an Animation"
     },
     {
       "name": "video_cancel",
@@ -1795,7 +1895,7 @@
     },
     {
       "name": "video_export",
-      "description": "Export Timeline"
+      "description": "Export Video for Editing"
     },
     {
       "name": "video_export_animated",
@@ -1808,6 +1908,10 @@
     {
       "name": "video_export_timeline",
       "description": "Export Screenplay Timeline"
+    },
+    {
+      "name": "video_finish",
+      "description": "Finish a Video"
     },
     {
       "name": "video_frames",
@@ -1838,8 +1942,8 @@
       "description": "List Screenplays"
     },
     {
-      "name": "video_move_clip",
-      "description": "Move Timeline Clip"
+      "name": "video_move_scene",
+      "description": "Move Scenes"
     },
     {
       "name": "video_preview",
@@ -1854,12 +1958,16 @@
       "description": "Rehearse Screenplay"
     },
     {
-      "name": "video_remove_clip",
-      "description": "Remove Timeline Clip"
-    },
-    {
       "name": "video_remove_keyframe",
       "description": "Remove Zoom Keyframe"
+    },
+    {
+      "name": "video_remove_scene",
+      "description": "Remove a Scene"
+    },
+    {
+      "name": "video_remove_sound",
+      "description": "Remove a Sound"
     },
     {
       "name": "video_render",
@@ -1868,10 +1976,6 @@
     {
       "name": "video_render_preview",
       "description": "Render Timeline Preview"
-    },
-    {
-      "name": "video_reorder",
-      "description": "Reorder Timeline Clips"
     },
     {
       "name": "video_revoice",
@@ -1886,16 +1990,28 @@
       "description": "Segment Video into Tracks"
     },
     {
-      "name": "video_set_clip",
-      "description": "Set Clip / Track Property"
-    },
-    {
       "name": "video_set_render_range",
       "description": "Set Render Range"
     },
     {
+      "name": "video_set_scene",
+      "description": "Change a Scene"
+    },
+    {
+      "name": "video_set_sound",
+      "description": "Change a Sound"
+    },
+    {
       "name": "video_set_speech",
       "description": "Set Speech"
+    },
+    {
+      "name": "video_set_style",
+      "description": "Set a Video's Entry"
+    },
+    {
+      "name": "video_set_track",
+      "description": "Change a Track"
     },
     {
       "name": "video_settings_get",
@@ -1907,19 +2023,15 @@
     },
     {
       "name": "video_split",
-      "description": "Split Timeline Clip"
+      "description": "Cut in Two"
     },
     {
       "name": "video_timeline",
-      "description": "Get Timeline"
+      "description": "Read a Video"
     },
     {
       "name": "video_transcribe",
       "description": "Transcribe Clip Speech"
-    },
-    {
-      "name": "video_trim",
-      "description": "Trim Timeline Clip"
     },
     {
       "name": "video_upscale",
@@ -1970,14 +2082,6 @@
       "description": "Stop Stream"
     },
     {
-      "name": "voice_chat_memory_add",
-      "description": "Remember Voice Chat Fact"
-    },
-    {
-      "name": "voice_chat_memory_clear",
-      "description": "Clear Voice Chat Memory"
-    },
-    {
       "name": "voice_chat_session_reset",
       "description": "Reset Voice Chat Session"
     },
@@ -2008,6 +2112,10 @@
     {
       "name": "workbench_delete",
       "description": "Delete Workbench"
+    },
+    {
+      "name": "workbench_duplicate",
+      "description": "Duplicate Workbench"
     },
     {
       "name": "workbench_get",
@@ -2082,6 +2190,10 @@
       "description": "List Workbenches"
     },
     {
+      "name": "workbench_move",
+      "description": "Move Workbench to a Chat"
+    },
+    {
       "name": "workbench_redo",
       "description": "Redo Workbench Edit"
     },
@@ -2104,6 +2216,10 @@
     {
       "name": "workspace_add",
       "description": "Add to Workspace"
+    },
+    {
+      "name": "workspace_list",
+      "description": "List Chat Files"
     },
     {
       "name": "workspace_search",

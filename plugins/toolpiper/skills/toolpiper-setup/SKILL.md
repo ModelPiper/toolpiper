@@ -18,7 +18,7 @@ still starting.
 
 ## Fix
 
-- **Not installed.** Tell the user to download the DMG from https://modelpiper.com/download,
+- **Not installed.** Tell the user to download the DMG from https://toolpiper.com/download,
   drag ToolPiper.app to `/Applications`, and launch it once, or to install it with Homebrew:
   `brew tap modelpiper/tap`, `brew trust modelpiper/tap`, `brew install --cask toolpiper`. It
   requires macOS 27 or later on Apple Silicon. The free tier needs no account.
@@ -30,13 +30,13 @@ still starting.
   to ToolPiper once: run `codex mcp login toolpiper` and approve ToolPiper's consent page.
 - **The agent is on a different machine from ToolPiper.** The plugin's server URL is loopback
   only. Point the user at ToolPiper's remote-access documentation,
-  https://modelpiper.com/docs/toolpiper, rather than editing configuration for them.
+  https://toolpiper.com/docs/toolpiper, rather than editing configuration for them.
 
 ## Rules
 
 - Never edit the agent's own settings or any MCP server list. The plugin already declares the
   server; a second entry does not help.
-- Install ToolPiper only from the DMG at modelpiper.com or the official Homebrew tap above, and
+- Install ToolPiper only from the DMG at toolpiper.com or the official Homebrew tap above, and
   only when the user asks. Never from another script or package source.
 - Read nothing from the user's files to reach ToolPiper. The loopback server needs no
   credentials, so the three checks above are the whole diagnosis.

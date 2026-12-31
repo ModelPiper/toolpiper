@@ -1,20 +1,20 @@
 {
   "name": "toolpiper",
   "displayName": "ToolPiper",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Connects Claude Code to ToolPiper, the on-device AI platform for macOS: local LLM inference, speech to text, vision and OCR, browser automation, video editing, and system control through one loopback MCP server.",
   "author": {
-    "name": "ModelPiper",
-    "email": "bracicot@modelpiper.com",
+    "name": "PiperKit Inc.",
+    "email": "bracicot@toolpiper.com",
     "url": "https://github.com/ModelPiper"
   },
-  "homepage": "https://modelpiper.com/toolpiper",
+  "homepage": "https://toolpiper.com/toolpiper",
   "repository": "https://github.com/ModelPiper/toolpiper",
   "icon": "./assets/icon.png",
-  "documentationUrl": "https://modelpiper.com/docs/toolpiper",
+  "documentationUrl": "https://toolpiper.com/docs/toolpiper",
   "supportUrl": "https://github.com/ModelPiper/toolpiper/issues",
-  "privacyPolicyUrl": "https://modelpiper.com/privacy",
-  "termsOfServiceUrl": "https://modelpiper.com/terms",
+  "privacyPolicyUrl": "https://toolpiper.com/privacy",
+  "termsOfServiceUrl": "https://toolpiper.com/terms",
   "license": "MIT",
   "keywords": ["mcp", "macos", "local-ai", "on-device", "llama-cpp", "speech-to-text", "ocr", "browser-automation", "screenshot", "video-editing", "system-control"],
   "mcpServers": {

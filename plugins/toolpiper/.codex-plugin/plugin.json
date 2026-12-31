@@ -1,13 +1,13 @@
 {
   "name": "toolpiper",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Connects Codex to ToolPiper, the on-device AI platform for macOS: local LLM inference, speech to text, vision and OCR, browser automation, video editing, and system control through one loopback MCP server.",
   "author": {
-    "name": "ModelPiper",
-    "email": "bracicot@modelpiper.com",
+    "name": "PiperKit Inc.",
+    "email": "bracicot@toolpiper.com",
     "url": "https://github.com/ModelPiper"
   },
-  "homepage": "https://modelpiper.com/toolpiper",
+  "homepage": "https://toolpiper.com/toolpiper",
   "repository": "https://github.com/ModelPiper/toolpiper",
   "license": "MIT",
   "keywords": ["mcp", "macos", "local-ai", "on-device", "llama-cpp", "speech-to-text", "ocr", "browser-automation", "screenshot", "video-editing", "system-control"],
@@ -16,13 +16,13 @@
   "interface": {
     "displayName": "ToolPiper",
     "shortDescription": "On-device AI tools for macOS through one local MCP server.",
-    "longDescription": "ToolPiper is a native macOS app that turns your Mac into a local AI platform: LLM inference on Metal, speech to text and text to speech on the Neural Engine, Apple Vision OCR and image analysis, Chrome automation over the accessibility tree, video editing and native system control. This plugin points Codex at the ToolPiper already running on your Mac, over loopback, and adds a setup skill that checks the app is installed, running and listening. Install ToolPiper itself from modelpiper.com.",
-    "developerName": "ModelPiper",
+    "longDescription": "ToolPiper is a native macOS app that turns your Mac into a local AI platform: LLM inference on Metal, speech to text and text to speech on the Neural Engine, Apple Vision OCR and image analysis, Chrome automation over the accessibility tree, video editing and native system control. This plugin points Codex at the ToolPiper already running on your Mac, over loopback, and adds a setup skill that checks the app is installed, running and listening. Install ToolPiper itself from toolpiper.com.",
+    "developerName": "PiperKit Inc.",
     "category": "Developer Tools",
     "capabilities": ["MCP", "Skills"],
-    "websiteURL": "https://modelpiper.com/toolpiper",
-    "privacyPolicyURL": "https://modelpiper.com/privacy",
-    "termsOfServiceURL": "https://modelpiper.com/terms",
+    "websiteURL": "https://toolpiper.com/toolpiper",
+    "privacyPolicyURL": "https://toolpiper.com/privacy",
+    "termsOfServiceURL": "https://toolpiper.com/terms",
     "defaultPrompt": [
       "Read the text in the screenshot on my desktop and summarize it.",
       "Transcribe ~/Downloads/standup.m4a and list the action items.",

@@ -11,7 +11,7 @@ This guide is for AI agents (Claude Code, Cline, Cursor, Codex, etc.) installing
 
 ToolPiper is a native macOS app distributed as a DMG:
 
-1. Download from https://modelpiper.com/download (the free tier is the full local model runner: no caps, no account).
+1. Download from https://toolpiper.com/download (the free tier is the full local model runner: no caps, no account).
 2. Open the DMG and drag **ToolPiper.app** to `/Applications`.
 3. Launch ToolPiper once. It starts the local HTTP and MCP server on `http://127.0.0.1:9998`.
 
@@ -67,7 +67,7 @@ claude mcp add -s user --transport http toolpiper "http://127.0.0.1:9998/mcp?pro
 - **Connection refused on 9998.** ToolPiper is not running. Launch it from `/Applications` (`open -a ToolPiper`) and wait a few seconds.
 - **The client shows "needs authentication" for the loopback URL.** Stale client-side session state; remove and re-add the server, then restart the client session. Loopback peers are trusted by design and never require an OAuth step.
 - **The client asks for a stdio command.** There is none. ToolPiper serves Streamable HTTP only; pick the HTTP transport and use the URL above.
-- **Connecting from another machine.** Only loopback is zero-config. LAN and remote access require bearer-token auth; see https://modelpiper.com/docs/toolpiper.
+- **Connecting from another machine.** Only loopback is zero-config. LAN and remote access require bearer-token auth; see https://toolpiper.com/docs/toolpiper.
 
 ## Privacy notes
 
