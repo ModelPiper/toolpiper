@@ -24,8 +24,8 @@ ToolPiper serves one transport, Streamable HTTP, at `http://127.0.0.1:9998/mcp`.
 ### Claude Code: the plugin (preferred)
 
 ```bash
-claude plugin marketplace add ModelPiper/toolpiper
-claude plugin install toolpiper@modelpiper
+claude plugin marketplace add ToolPiper/toolpiper
+claude plugin install toolpiper@toolpiper
 ```
 
 The plugin declares the server and bundles a setup skill that diagnoses a missing or stopped app. It edits no configuration files.

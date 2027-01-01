@@ -2,7 +2,7 @@
 
 **macOS 27 or later on Apple Silicon.** This extension talks to the ToolPiper app running on the
 same Mac. It does not work on Windows, on Linux, or on an Intel Mac, and it does nothing on its
-own: install ToolPiper first, from [modelpiper.com/toolpiper](https://modelpiper.com/toolpiper).
+own: install ToolPiper first, from [toolpiper.com/toolpiper](https://toolpiper.com/toolpiper).
 
 ToolPiper turns your Mac into a local AI platform: bundled LLM inference on Metal, speech to text
 and text to speech on the Neural Engine, Apple Vision OCR and image analysis, Chrome automation
@@ -13,14 +13,14 @@ loopback.
 ## Install
 
 1. Download `toolpiper-<version>.mcpb` from the
-   [releases page](https://github.com/ModelPiper/toolpiper/releases).
+   [releases page](https://github.com/ToolPiper/toolpiper/releases).
 2. Double click it. Claude Desktop opens its install sheet and shows the tool list.
 3. Click Install.
 
 You can also drag the file onto the Claude Desktop window, or open Settings, Extensions, Advanced
 settings, Install extension.
 
-Then install ToolPiper itself from [modelpiper.com/toolpiper](https://modelpiper.com/toolpiper) and
+Then install ToolPiper itself from [toolpiper.com/toolpiper](https://toolpiper.com/toolpiper) and
 launch it once. This extension needs a ToolPiper newer than 0.0.9-beta (build 63). Earlier builds do
 not serve its tool profile. Nothing else needs configuring: the connection is loopback, so there is no token,
 no OAuth step and no account.
@@ -37,7 +37,7 @@ no OAuth step and no account.
 
 ## Privacy Policy
 
-Full policy: [modelpiper.com/privacy](https://modelpiper.com/privacy).
+Full policy: [toolpiper.com/privacy](https://toolpiper.com/privacy).
 
 **ToolPiper keeps your content on your Mac.** With local models, your prompts, files and outputs
 stay on this machine. ToolPiper contacts our servers for update checks, a license check when you're
@@ -65,7 +65,7 @@ The ToolPiper app is free to download and its local model runner, every speech f
 system control need no account and have no cap, so most of the catalog can be exercised as
 downloaded. Paid tools answer a free-tier caller with one sentence and an upgrade link instead of a
 result. To exercise those, ask for a test license at
-[bracicot@modelpiper.com](mailto:bracicot@modelpiper.com) and one will be issued for the review.
+[bracicot@toolpiper.com](mailto:bracicot@toolpiper.com) and one will be issued for the review.
 
 The extension serves the `directory` profile: the ToolPiper catalog minus every tool that uses an
 AI model to generate images, video or audio, which the Software Directory Policy section 4.B bars.
@@ -81,7 +81,7 @@ with no need to restart Claude Desktop.
 **The tool list is short.** Claude Desktop is showing the not-running state. See above.
 
 **A tool answers with an upgrade link.** That tool is on a paid plan. The current ladder is at
-[modelpiper.com/pricing](https://modelpiper.com/pricing).
+[toolpiper.com/pricing](https://toolpiper.com/pricing).
 
 **Nothing happens at all.** Check that ToolPiper is listening:
 

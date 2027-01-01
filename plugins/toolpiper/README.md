@@ -9,8 +9,8 @@ called.
 ## Install in Claude Code
 
 ```bash
-claude plugin marketplace add ModelPiper/toolpiper
-claude plugin install toolpiper@modelpiper
+claude plugin marketplace add ToolPiper/toolpiper
+claude plugin install toolpiper@toolpiper
 ```
 
 Claude Code's copy serves the `directory` profile: the catalog minus every tool that uses an AI
@@ -19,8 +19,8 @@ model to generate images, video or audio.
 ## Install in Codex
 
 ```bash
-codex plugin marketplace add ModelPiper/toolpiper
-codex plugin add toolpiper@modelpiper
+codex plugin marketplace add ToolPiper/toolpiper
+codex plugin add toolpiper@toolpiper
 ```
 
 Codex's copy serves the full catalog. When Codex asks to sign in to ToolPiper, approve

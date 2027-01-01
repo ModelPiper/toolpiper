@@ -8,9 +8,9 @@ No cloud required for local models. No Docker. No Python. No API keys. Your prom
 - **Download:** https://toolpiper.com/download (free; the full local model runner has no caps and needs no account)
 - **Docs:** https://toolpiper.com/docs/toolpiper
 - **Tool catalog:** https://toolpiper.com/mcp-tools
-- **Community:** https://github.com/ModelPiper/modelpiper-community
+- **Community:** https://github.com/ToolPiper/toolpiper-community
 
-> This repository is the official home for ToolPiper's MCP server manifest (`server.json`), the Claude Code plugin (`plugins/toolpiper`), and the setup guides. The ToolPiper app itself is not open source, but its privacy claims do not ask for trust: every byte of network traffic is observable on your own machine. Open-source siblings live in this org: [PiperSR](https://github.com/ModelPiper/PiperSR) (ANE super-resolution model), [FluidAudio](https://github.com/ModelPiper/FluidAudio), [mlx-audio-swift](https://github.com/ModelPiper/mlx-audio-swift).
+> This repository is the official home for ToolPiper's MCP server manifest (`server.json`), the Claude Code plugin (`plugins/toolpiper`), and the setup guides. The ToolPiper app itself is not open source, but its privacy claims do not ask for trust: every byte of network traffic is observable on your own machine. Open-source siblings live in this org: [PiperSR](https://github.com/ToolPiper/PiperSR) (ANE super-resolution model), [FluidAudio](https://github.com/ToolPiper/FluidAudio), [mlx-audio-swift](https://github.com/ToolPiper/mlx-audio-swift).
 
 ## Quick start
 
@@ -19,8 +19,8 @@ Install ToolPiper, launch it once, then connect any MCP client over Streamable H
 Download the disk image from [toolpiper.com/download](https://toolpiper.com/download), or install with Homebrew:
 
 ```bash
-brew tap modelpiper/tap
-brew trust modelpiper/tap
+brew tap toolpiper/tap
+brew trust toolpiper/tap
 brew install --cask toolpiper
 ```
 
@@ -29,8 +29,8 @@ The `trust` line is required once: Homebrew 6 refuses casks from taps outside it
 **Claude Code, as a plugin** (one server entry, nothing to configure by hand):
 
 ```bash
-claude plugin marketplace add ModelPiper/toolpiper
-claude plugin install toolpiper@modelpiper
+claude plugin marketplace add ToolPiper/toolpiper
+claude plugin install toolpiper@toolpiper
 ```
 
 **Claude Code, as a manual server:**
@@ -42,8 +42,8 @@ claude mcp add -s user --transport http toolpiper http://127.0.0.1:9998/mcp
 **Codex, as a plugin:**
 
 ```bash
-codex plugin marketplace add ModelPiper/toolpiper
-codex plugin add toolpiper@modelpiper
+codex plugin marketplace add ToolPiper/toolpiper
+codex plugin add toolpiper@toolpiper
 ```
 
 Or as a manual server: `codex mcp add toolpiper --url http://127.0.0.1:9998/mcp`. Codex signs in to ToolPiper once; approve ToolPiper's consent page when it appears.
@@ -58,7 +58,7 @@ Or as a manual server: `codex mcp add toolpiper --url http://127.0.0.1:9998/mcp`
 }
 ```
 
-**Claude Desktop, as a one-click extension:** download [`toolpiper-1.0.5.mcpb`](https://github.com/ModelPiper/toolpiper/releases/download/desktop-extension-v1.0.5/toolpiper-1.0.5.mcpb) from [Releases](https://github.com/ModelPiper/toolpiper/releases) and double-click it; Claude Desktop shows its install sheet. The JSON block above does not apply to Claude Desktop, whose config file runs local stdio servers only. Source, build script and privacy statement: [`desktop-extension/`](desktop-extension/). It is a small Node.js forwarder that relays Claude Desktop's stdio to the same loopback server, and it serves the `directory` profile: the catalog minus every tool that uses an AI model to generate images, video or audio.
+**Claude Desktop, as a one-click extension:** download [`toolpiper-1.0.6.mcpb`](https://github.com/ToolPiper/toolpiper/releases/download/desktop-extension-v1.0.6/toolpiper-1.0.6.mcpb) from [Releases](https://github.com/ToolPiper/toolpiper/releases) and double-click it; Claude Desktop shows its install sheet. The JSON block above does not apply to Claude Desktop, whose config file runs local stdio servers only. Source, build script and privacy statement: [`desktop-extension/`](desktop-extension/). It is a small Node.js forwarder that relays Claude Desktop's stdio to the same loopback server, and it serves the `directory` profile: the catalog minus every tool that uses an AI model to generate images, video or audio.
 
 Installing with an AI agent? Point it at [`llms-install.md`](llms-install.md).
 

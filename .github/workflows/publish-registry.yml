@@ -5,8 +5,8 @@
 # product, because publishing was a manual step nobody re-ran. This makes it a
 # consequence of the push instead of a thing to remember.
 #
-# WHY OIDC: the `io.github.ModelPiper/*` namespace is authenticated either by an
-# interactive GitHub login or by a GitHub Action running on a ModelPiper repo.
+# WHY OIDC: the `io.github.ToolPiper/*` namespace is authenticated either by an
+# interactive GitHub login or by a GitHub Action running on a ToolPiper repo.
 # This is the second, so publishing needs no personal OAuth grant and stores no
 # credential; the job authenticates as this repository.
 name: Publish to MCP Registry

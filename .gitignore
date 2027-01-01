@@ -1,6 +1,6 @@
 # This file travels with the mirror, which is the point.
 #
-# The mirror is pushed to github.com/ModelPiper/toolpiper with `rsync --delete`,
+# The mirror is pushed to github.com/ToolPiper/toolpiper with `rsync --delete`,
 # and rsync copies what is ON DISK rather than what git tracks. The monorepo's
 # own .gitignore sits at the monorepo root, does not travel, and therefore
 # protects nothing on the far side. Without this file a push carries every

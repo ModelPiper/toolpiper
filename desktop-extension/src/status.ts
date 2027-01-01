@@ -34,7 +34,7 @@ export function notRunningText(origin: string): string {
         'ToolPiper is not running on this Mac, so none of its tools are available right now.',
         '',
         'Start it:    open -a ToolPiper',
-        'Get it:      https://modelpiper.com/toolpiper',
+        'Get it:      https://toolpiper.com/toolpiper',
         '',
         `This extension speaks only to ${origin} on this machine. It downloads nothing and`,
         'installs nothing. When ToolPiper starts, its tool list appears here on its own.',
@@ -46,6 +46,6 @@ export function unavailableText(toolName: string): string {
         `"${toolName}" is a ToolPiper tool, and ToolPiper is not running on this Mac.`,
         '',
         'Start it:    open -a ToolPiper',
-        'Get it:      https://modelpiper.com/toolpiper',
+        'Get it:      https://toolpiper.com/toolpiper',
     ].join('\n');
 }

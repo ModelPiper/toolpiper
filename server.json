@@ -1,11 +1,11 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ModelPiper/toolpiper",
+  "name": "io.github.ToolPiper/toolpiper",
   "description": "On-device MCP tools for macOS: local AI, speech, vision, browser automation, system control.",
   "version": "0.0.12-beta",
   "status": "active",
   "repository": {
-    "url": "https://github.com/ModelPiper/toolpiper.git",
+    "url": "https://github.com/ToolPiper/toolpiper.git",
     "source": "github"
   },
   "icons": [
